@@ -1,0 +1,41 @@
+/* CLUBE */
+
+.club-hero { display: flex; flex-direction: column; gap: 4px; }
+
+.club-slogan { font-size: 13px; color: var(--orange); font-weight: 600; }
+
+.seg.four { grid-template-columns: repeat(4, 1fr); }
+
+.seg.four button { font-size: 11px; padding: 8px 0; }
+
+.group-title { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+
+/* PLANOS */
+
+.plan { display: flex; flex-direction: column; gap: 10px; }
+
+.plan.featured { border-color: var(--orange); background: linear-gradient(135deg, color-mix(in srgb, var(--orange) 16%, #0a0a0a), #161616 70%); }
+
+.plan-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+
+.plan-top h3 { font-size: 18px; }
+
+.plan-price { font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 800; color: var(--orange); line-height: 1; }
+
+.plan-price small { font-family: 'Inter', Arial, sans-serif; font-size: 11px; font-weight: 500; color: var(--muted); }
+
+.perks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+
+.perks li { font-size: 13px; color: #cfcfcf; padding-left: 20px; position: relative; }
+
+.perks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+
+.sent { font-size: 12px; font-weight: 600; color: #22c55e; text-align: center; padding: 6px 0; }
+
+/* CONVÊNIOS */
+
+.agreement { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+
+.agreement:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.agreement b { color: var(--orange); white-space: nowrap; }

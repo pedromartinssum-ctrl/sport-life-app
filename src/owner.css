@@ -1,0 +1,66 @@
+/* LISTA DE ALUNOS */
+
+.search {
+  width: 100%;
+  padding: 11px 12px;
+  background: #202020;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.search:focus { outline: none; border-color: var(--orange); }
+
+.letter-head {
+  margin-top: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.student-row { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; }
+
+.student-row .avatar { width: 42px; height: 42px; font-size: 20px; flex-shrink: 0; }
+
+/* PÁGINA DO ALUNO */
+
+.day-card { border-color: var(--orange-line); }
+
+.day-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+.day-head h3 { font-size: 16px; color: var(--orange); }
+
+.ex-edit-row {
+  display: grid;
+  grid-template-columns: 1fr 84px 34px;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.ex-edit-row input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 8px;
+  background: #202020;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
+
+.ex-edit-row input:focus { outline: none; border-color: var(--orange); }
+
+.ex-edit-row .x {
+  height: 34px;
+  border-radius: 8px;
+  background: #242424;
+  color: var(--muted);
+  font-size: 14px;
+}
