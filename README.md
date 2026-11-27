@@ -1,33 +1,52 @@
-# Sport Life — site institucional (protótipo)
+# Sport Life App
 
-Este é um protótipo visual em React + TypeScript + Vite, preparado para apresentação inicial da proposta à academia Sport Life.
+Aplicativo de gestão para academias de bairro, com **área do aluno** e **painel do proprietário**. Projeto de demonstração feito com React, TypeScript e Vite.
 
-## Requisitos
-- Node.js instalado
-- Visual Studio Code
+> Projeto de portfólio. Todos os nomes, planos, promoções e dados exibidos são fictícios.
+
+## Funcionalidades
+
+**Área do aluno**
+- Treinos individuais
+- Informações e contato da academia
+- Promoções e clube de benefícios
+
+**Painel do proprietário**
+- Gerenciamento de alunos
+- Edição das informações da academia
+- Gestão de planos, convênios e do clube de benefícios
+
+## Tecnologias
+
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vitejs.dev/)
+- CSS
 
 ## Como executar
-1. Extraia o arquivo ZIP.
-2. Abra a pasta `sport-life-site` no VS Code.
-3. Abra o terminal integrado: **Terminal > Novo Terminal**.
-4. Execute:
+
+Requisitos: [Node.js](https://nodejs.org/) instalado.
 
 ```bash
+git clone https://github.com/pedromartinssum-ctrl/sport-life-app.git
+cd sport-life-app
 npm install
 npm run dev
 ```
 
-5. Abra no navegador o endereço local mostrado pelo Vite (normalmente `http://localhost:5173`).
+Abra no navegador o endereço mostrado pelo Vite (normalmente `http://localhost:5173`).
 
-## Antes de apresentar como versão oficial
-Confirme com o proprietário:
-- Logo e identidade visual oficiais
-- Endereço, telefone e redes sociais
-- Modalidades realmente oferecidas
-- Planos, preços, horários e condições
-- Fotografias autorizadas da academia
+## Status do projeto
 
-Os textos, modalidades e imagens deste protótipo são ilustrativos. Os links de contato e Instagram precisam ser substituídos pelos canais oficiais.
+Esta é uma versão de front-end com dados de exemplo. Ainda não inclui banco de dados, autenticação real nem servidor.
 
-## Escopo atual
-Somente a vitrine institucional. Não inclui login, cadastro de alunos, treinos, banco de dados, painel administrativo, servidor Java ou integração com IA. Essas partes dependem da aprovação do projeto e de uma etapa própria de planejamento.
+## Próximos passos
+
+- Banco de dados e autenticação
+- Suporte a várias academias no mesmo aplicativo (multi-tenant)
+- Adaptação completa para dispositivos móveis
+
+## Autor
+
+**Pedro Paulo Martins da Silva**
+Engenharia de Software · [LinkedIn](https://www.linkedin.com/in/pedropaulo24b262303) · [GitHub](https://github.com/pedromartinssum-ctrl)
